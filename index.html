@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juiude — Тарасова Наталья | Ведущая праздников</title>
+  <meta name="description" content="Тарасова Наталья — профессиональная ведущая свадеб, корпоративов и дней рождения. Сделайте ваш праздник незабываемым!">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎤</text></svg>">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="На главную">Juiude</a>
+      <nav class="header__nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="header__nav-list">
+          <li><a href="#services" class="header__nav-link">Услуги</a></li>
+          <li><a href="#portfolio" class="header__nav-link">Портфолио</a></li>
+          <li><a href="#reviews" class="header__nav-link">Отзывы</a></li>
+          <li><a href="#contact" class="header__nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="header__burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Тарасова Наталья</h1>
+          <p class="hero__subtitle">Сделаю ваш праздник незабываемым</p>
+          <p class="hero__desc">Профессиональная ведущая свадеб, корпоративов и дней рождения. Индивидуальный подход, искренние эмоции и море смеха.</p>
+          <a href="#contact" class="btn btn--primary hero__btn">Заказать</a>
+        </div>
+        <div class="hero__image">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop&crop=face&auto=format&fm=webp" type="image/webp">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop&crop=face&auto=format" alt="Тарасова Наталья — ведущая праздников" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section scroll-animate" id="services">
+      <div class="container">
+        <h2 class="section__title">Услуги и цены</h2>
+        <div class="services__grid">
+          <article class="services__card scroll-animate">
+            <i class="fas fa-ring services__icon" aria-hidden="true"></i>
+            <h3 class="services__card-title">Свадьба</h3>
+            <p class="services__card-desc">Идеальная свадьба — это та, где каждый момент наполнен счастьем. Я помогу создать атмосферу любви и радости.</p>
+            <p class="services__card-price">от 50 000 ₽</p>
+          </article>
+          <article class="services__card scroll-animate">
+            <i class="fas fa-briefcase services__icon" aria-hidden="true"></i>
+            <h3 class="services__card-title">Корпоратив</h3>
+            <p class="services__card-desc">Сплотить коллектив, зарядить энергией и подарить незабываемый вечер — моя задача. Интерактивы, конкурсы, живое общение.</p>
+            <p class="services__card-price">от 30 000 ₽</p>
+          </article>
+          <article class="services__card scroll-animate">
+            <i class="fas fa-birthday-cake services__icon" aria-hidden="true"></i>
+            <h3 class="services__card-title">День рождения</h3>
+            <p class="services__card-desc">Сделаю ваш день рождения ярким и запоминающимся. Индивидуальный сценарий под ваш вкус и формат.</p>
+            <p class="services__card-price">от 20 000 ₽</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section scroll-animate" id="portfolio">
+      <div class="container">
+        <h2 class="section__title">Портфолио</h2>
+        <div class="portfolio__grid">
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 1">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=300&h=300&fit=crop&auto=format" alt="Свадебное мероприятие — фото 1" loading="lazy">
+          </div>
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 2">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=300&h=300&fit=crop&auto=format" alt="Корпоративное мероприятие — фото 2" loading="lazy">
+          </div>
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 3">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=300&h=300&fit=crop&auto=format" alt="День рождения — фото 3" loading="lazy">
+          </div>
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 4">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=300&h=300&fit=crop&auto=format" alt="Свадебное мероприятие — фото 4" loading="lazy">
+          </div>
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 5">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=300&h=300&fit=crop&auto=format" alt="Концертное мероприятие — фото 5" loading="lazy">
+          </div>
+          <div class="portfolio__item scroll-animate" tabindex="0" role="button" aria-label="Увеличить фото 6">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=300&h=300&fit=crop&auto=format" alt="Праздничное мероприятие — фото 6" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section scroll-animate" id="reviews">
+      <div class="container">
+        <h2 class="section__title">Отзывы</h2>
+        <div class="reviews__carousel" id="reviews-carousel" aria-label="Карусель отзывов">
+          <div class="reviews__track" id="reviews-track">
+            <blockquote class="reviews__card scroll-animate">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&auto=format" alt="Фото Анны" class="reviews__avatar" loading="lazy">
+              <p class="reviews__text">«Наталья — невероятная ведущая! Наша свадьба прошла идеально, гости до сих пор вспоминают. Спасибо за тёплую атмосферу!»</p>
+              <cite class="reviews__author">— Анна и Дмитрий</cite>
+            </blockquote>
+            <blockquote class="reviews__card scroll-animate">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&auto=format" alt="Фото Сергея" class="reviews__avatar" loading="lazy">
+              <p class="reviews__text">«Корпоратив удался! Все коллеги были в восторге. Наталья учла все пожелания, программа была живой и интересной. Рекомендую!»</p>
+              <cite class="reviews__author">— Сергей, ООО «ТехноПром»</cite>
+            </blockquote>
+            <blockquote class="reviews__card scroll-animate">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&auto=format" alt="Фото Елены" class="reviews__avatar" loading="lazy">
+              <p class="reviews__text">«День рождения дочери прошёл волшебно! Дети были счастливы, а родители спокойны. Наталья — профессионал с большой буквы!»</p>
+              <cite class="reviews__author">— Елена</cite>
+            </blockquote>
+          </div>
+          <div class="reviews__controls">
+            <button class="reviews__btn reviews__btn--prev" id="reviews-prev" aria-label="Предыдущий отзыв"><i class="fas fa-chevron-left"></i></button>
+            <button class="reviews__btn reviews__btn--next" id="reviews-next" aria-label="Следующий отзыв"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section scroll-animate" id="contact">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <div class="contact__inner">
+          <div class="contact__info">
+            <p class="contact__item"><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+71234567890" aria-label="Позвонить: +7 (123) 456-78-90">+7 (123) 456-78-90</a></p>
+            <p class="contact__item"><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:natalia@juiude.ru" aria-label="Написать на email">natalia@juiude.ru</a></p>
+            <div class="contact__socials">
+              <a href="https://instagram.com/juiude" target="_blank" rel="noopener noreferrer" class="contact__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://wa.me/71234567890" target="_blank" rel="noopener noreferrer" class="contact__social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <form class="contact__form" id="contact-form" novalidate>
+            <div class="contact__form-group">
+              <label for="form-name" class="contact__form-label">Имя</label>
+              <input type="text" id="form-name" name="name" class="contact__form-input" placeholder="Ваше имя" required autocomplete="name">
+              <span class="contact__form-error" id="form-name-error" role="alert"></span>
+            </div>
+            <div class="contact__form-group">
+              <label for="form-phone" class="contact__form-label">Телефон</label>
+              <input type="tel" id="form-phone" name="phone" class="contact__form-input" placeholder="+7 (999) 999-99-99" required autocomplete="tel">
+              <span class="contact__form-error" id="form-phone-error" role="alert"></span>
+            </div>
+            <div class="contact__form-group">
+              <label for="form-message" class="contact__form-label">Сообщение</label>
+              <textarea id="form-message" name="message" class="contact__form-input contact__form-textarea" placeholder="Ваше сообщение" rows="4" required></textarea>
+              <span class="contact__form-error" id="form-message-error" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn--primary contact__form-btn">Отправить</button>
+            <p class="contact__form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Наверх"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <span class="lightbox__close" id="lightbox-close" tabindex="0" role="button" aria-label="Закрыть">&times;</span>
+    <img class="lightbox__image" id="lightbox-image" src="" alt="Увеличенное изображение">
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Juiude — Тарасова Наталья. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

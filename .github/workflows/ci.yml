@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check HTML validity
+        run: |
+          sudo apt-get update && sudo apt-get install -y tidy
+          tidy -e index.html 2>&1 || true
+
+      - name: Check CSS syntax
+        run: |
+          sudo apt-get install -y nodejs npm
+          npm install -g csslint 2>/dev/null || true
+          csslint style.css 2>&1 || true
+
+      - name: Check JS syntax
+        run: |
+          sudo apt-get install -y nodejs npm
+          npm install -g eslint 2>/dev/null || true
+          eslint script.js --no-eslintrc --env browser,es2021 --parser-options ecmaVersion:2021 --rule '{"no-unused-vars":"warn","no-undef":"error"}' 2>&1 || true
+
+      - name: Check file existence
+        run: |
+          test -f index.html || (echo "Missing index.html" && exit 1)
+          test -f style.css || (echo "Missing style.css" && exit 1)
+          test -f script.js || (echo "Missing script.js" && exit 1)
+          echo "All required files present"
